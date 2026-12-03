@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "prHourlyLimit": 8,
   "extends": [
     "config:recommended",
     "github>lightwell-experience/renovate-config:java-remediated#1.0.2"
@@ -10,7 +11,9 @@
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["maven"],
       "registryUrls": [
-        "https://packages.redhat.com/lightwell/public-lightwell-demo/java/remediated/"
+        "https://packages.redhat.com/lightwell/public-lightwell-demo/java/remediated/",
+        "https://packages.redhat.com/lightwell/public-lightwell-demo/java/validated/",
+        "https://repo.maven.apache.org/maven2"
       ]
     }
   ]
